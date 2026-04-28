@@ -1,0 +1,312 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 100%;
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    opacity: 0.9;
+    font-size: 1rem;
+}
+
+.screen {
+    display: none;
+    padding: 30px 20px;
+}
+
+.screen.active {
+    display: block;
+}
+
+/* Level Selection */
+.level-cards {
+    display: grid;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.level-card {
+    background: #f8f9fa;
+    border: 3px solid #e9ecef;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.level-card:hover {
+    transform: translateY(-5px);
+    border-color: #667eea;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+}
+
+.level-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.level-card h3 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.level-card p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.difficulty {
+    display: inline-block;
+    background: #667eea;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* Workout Screen */
+.workout-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.timer-display {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #667eea;
+}
+
+.progress-info {
+    color: #666;
+    font-weight: bold;
+}
+
+.exercise-screen {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.exercise-screen.rest-mode {
+    background: #fff3cd;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.exercise-icon {
+    font-size: 5rem;
+    margin-bottom: 20px;
+}
+
+#exercise-name {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.exercise-timer, .rest-timer {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #667eea;
+    margin: 20px 0;
+}
+
+.rest-timer {
+    color: #ffc107;
+}
+
+.exercise-reps {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.exercise-description {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.exercise-description h4 {
+    color: #667eea;
+    margin-bottom: 10px;
+}
+
+.exercise-description p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.video-btn {
+    display: inline-block;
+    background: #ff0000;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.video-btn:hover {
+    background: #cc0000;
+    transform: scale(1.05);
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+    background: #e9ecef;
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: #dee2e6;
+}
+
+/* Progress Bar */
+.progress-bar {
+    background: #e9ecef;
+    height: 10px;
+    border-radius: 5px;
+    margin-top: 30px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+/* Completion Screen */
+.completion-icon {
+    font-size: 6rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#completion-screen h2 {
+    text-align: center;
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.congrats {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #667eea;
+}
+
+.stat-label {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+#restart-btn {
+    display: block;
+    width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .exercise-icon {
+        font-size: 4rem;
+    }
+    
+    .exercise-timer, .rest-timer {
+        font-size: 3rem;
+    }
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>15 Min Home Workout - No Excuses!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💪 15 Min Home Workout</h1>
+            <p class="tagline">No Equipment • No Excuses • Just Results</p>
+        </header>
+
+        <!-- Level Selection Screen -->
+        <div id="level-screen" class="screen active">
+            <h2>Choose Your Level</h2>
+            <div class="level-cards">
+                <div class="level-card" data-level="beginner">
+                    <div class="level-icon">🌱</div>
+                    <h3>Beginner</h3>
+                    <p>Perfect for starting your fitness journey</p>
+                    <span class="difficulty">Difficulty: Easy</span>
+                </div>
+                <div class="level-card" data-level="intermediate">
+                    <div class="level-icon">🔥</div>
+                    <h3>Intermediate</h3>
+                    <p>Ready to challenge yourself?</p>
+                    <span class="difficulty">Difficulty: Medium</span>
+                </div>
+                <div class="level-card" data-level="advanced">
+                    <div class="level-icon">💀</div>
+                    <h3>Advanced</h3>
+                    <p>Maximum intensity for experienced athletes</p>
+                    <span class="difficulty">Difficulty: Hard</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Workout Screen -->
+        <div id="workout-screen" class="screen">
+            <div class="workout-header">
+                <button id="back-btn" class="btn-secondary">← Back</button>
+                <div class="timer-display">
+                    <span id="total-timer">15:00</span>
+                </div>
+                <div class="progress-info">
+                    <span id="exercise-counter">1/10</span>
+                </div>
+            </div>
+
+            <div class="workout-content">
+                <!-- Rest Screen -->
+                <div id="rest-screen" class="exercise-screen rest-mode">
+                    <div class="exercise-icon">😮‍💨</div>
+                    <h2>Rest Time!</h2>
+                    <div class="rest-timer" id="rest-timer">5</div>
+                    <p>Get ready for the next exercise</p>
+                </div>
+
+                <!-- Exercise Screen -->
+                <div id="exercise-screen" class="exercise-screen">
+                    <div class="exercise-icon" id="exercise-icon">🏃</div>
+                    <h2 id="exercise-name">Jumping Jacks</h2>
+                    <div class="exercise-timer" id="exercise-timer">45</div>
+                    <p class="exercise-reps" id="exercise-reps">45 seconds</p>
+                    
+                    <div class="exercise-description">
+                        <h4>How to do it:</h4>
+                        <p id="exercise-desc">Stand with feet together, jump while spreading legs and raising arms overhead.</p>
+                    </div>
+
+                    <a href="#" target="_blank" id="video-link" class="video-btn">
+                        🎥 Watch Video Tutorial
+                    </a>
+
+                    <div class="controls">
+                        <button id="skip-btn" class="btn-primary">Skip Exercise</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+        </div>
+
+        <!-- Completion Screen -->
+        <div id="completion-screen" class="screen">
+            <div class="completion-icon">🎉</div>
+            <h2>Workout Complete!</h2>
+            <p class="congrats">Amazing job! You crushed your 15-minute workout!</p>
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-value" id="completed-exercises">10</span>
+                    <span class="stat-label">Exercises Done</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" id="calories-burned">~150</span>
+                    <span class="stat-label">Calories Burned</span>
+                </div>
+            </div>
+            <button id="restart-btn" class="btn-primary">Do Another Workout</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
